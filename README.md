@@ -1,8 +1,8 @@
-# Unified Phage Database (UPD) Aggregator Engine
+# Aggregator Engine Use Case -- The Grand Unified Phage Database
 
 Bayer Co.Lab AIxBio Hackathon 2026
 
-The **Unified Phage Database (UPD) Aggregator Engine** is an enterprise-grade, asynchronous, event-driven ETL (Extract, Transform, Load) pipeline built in object-oriented Python. The engine aggregates phage genomic data from three major biological sources (**PhagesDB**, **INPHARED**, and **BV-BRC**), validates data integrity against strict schemas, and performs atomic upserts into a relational database.
+The ** Grand Unified Phage Database (GUPD) ** is an enterprise-grade, asynchronous, event-driven ETL (Extract, Transform, Load) pipeline built in object-oriented Python. The engine aggregates phage genomic data from three major biological sources (**PhagesDB**, **INPHARED**, and **BV-BRC**), validates data integrity against strict schemas, and performs atomic upserts into a relational database.
 
 ---
 
