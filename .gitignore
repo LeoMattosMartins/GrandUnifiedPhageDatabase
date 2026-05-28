@@ -1,0 +1,35 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Secrets / Configuration
+.env
+.env.*
+
+# Local data & caches
+data/
+*.sqlite
+
+# Logs
+*.log
+nohup.out
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Supabase temp & local files
+supabase/.temp/
+supabase/.gitignore
+
+# Temp generated SQL schema files
+schema.sql
